@@ -5,6 +5,8 @@ Vilniaus "Veiksmo" gimnazijos II klasės informatikos pamokos medžiaga ir uždu
 
 [06 Kompiuterinė logika](https://github.com/veiksmo/10/blob/main/06-Kompiuterine_logika/06.1_Loginiai_elementai_ir_operatoriai.pdf)
 
+[Основы программирования](https://gamma.app/docs/10-Programavimo-pagrindai-2mz120i7dwki4ir)
+
 ## ✍️ Praktika ✍️
 
 ## 🌐 Interaktyvūs žiniatinklio portalai, skirti savarankiškam mokymuisi 🌐
