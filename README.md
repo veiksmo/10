@@ -1,3 +1,5 @@
+[Stebėsenos duomenų rinkimas](https://survey.synopticom.com/w/index.php/768986?lang=lt&P01=88&P04=5)
+
 # II klasė INFORMATIKA 
 Vilniaus "Veiksmo" gimnazijos II klasės informatikos pamokos medžiaga ir užduotys 
 
