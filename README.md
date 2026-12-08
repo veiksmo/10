@@ -1,4 +1,4 @@
-[Stebėsenos duomenų rinkimas](https://survey.synopticom.com/w/index.php/768986?lang=lt&P01=88&P04=5)
+⬇️ [LR NŠA Python Windows 64-bit](https://drive.google.com/file/d/1zPKOfh5XZtRGQGHZvkflh9o_siy3mzmB/view?usp=drive_link)
 
 # II klasė INFORMATIKA 
 Vilniaus "Veiksmo" gimnazijos II klasės informatikos pamokos medžiaga ir užduotys 
