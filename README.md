@@ -9,6 +9,8 @@ Vilniaus "Veiksmo" gimnazijos II klasės informatikos pamokos medžiaga ir uždu
 
 [Основы программирования](https://gamma.app/docs/10-Programavimo-pagrindai-2mz120i7dwki4ir)
 
+[Среда разработки программного обеспечения](https://gamma.app/docs/10-Programavimo-aplinka-1zteet9r8lf6l13)
+
 ## ✍️ Praktika ✍️
 
 ## 🌐 Interaktyvūs žiniatinklio portalai, skirti savarankiškam mokymuisi 🌐
